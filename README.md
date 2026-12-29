@@ -55,6 +55,7 @@ A curated list of things built with **[machin](https://github.com/javimosch/mach
 - **[machin-deflate](https://github.com/javimosch/machin-deflate)** — a clean-room deflate compressor: parallel LZ77 + dynamic Huffman; smaller output than libdeflate level 6 and ~2× faster than zlib on 52 MB of source.
 - **[machin-fastfloat](https://github.com/javimosch/machin-fastfloat)** — a clean-room fast float parser: bit-exact vs fast_float/strtod, ~4–5× faster than fast_float with parallel mmap workers.
 - **[machin-jpeg](https://github.com/javimosch/machin-jpeg)** — a clean-room baseline JPEG decoder: bit-identical pixels vs libjpeg-turbo (islow IDCT, fancy upsampling, fixed-point YCbCr).
+- **[machin-wasm-size](https://github.com/javimosch/machin-wasm-size)** — six workloads (csv, teddy, ndjson, blake3, sha256) in one freestanding wasm32 module: 4.5 KB gzipped, ~17× smaller than the Rust equivalent.
 - **[machin-jwt](https://github.com/javimosch/machin-jwt)** — a JWT decoder: decode header/payload (base64url JSON) and extract a claim. Drove **base64** builtins (`base64_encode`/`base64_decode`) into machin.
 - **[machin-hmac](https://github.com/javimosch/machin-hmac)** — compute/verify HMAC-SHA256 (or SHA-256) signatures — webhook verification (GitHub/Stripe). Drove **hash** builtins (`sha256`/`hmac_sha256`) into machin.
 - **[machin-wc](https://github.com/javimosch/machin-wc)** — a `wc` clone (lines/words/bytes), matching coreutils. Drove **`read_stdin`** (slurp stdin verbatim) into machin.
