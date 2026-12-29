@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="awesome-machin — the MFL directory">
-<meta property="og:description" content="160 apps, tools, games and services built with machin — the Machine-First Language.">
+<meta property="og:description" content="161 apps, tools, games and services built with machin — the Machine-First Language.">
 <meta property="og:url" content="https://javimosch.github.io/awesome-machin/">
 <meta property="og:image" content="https://javimosch.github.io/awesome-machin/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,7 +69,7 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
 <body>
 <header><div class="wrap">
   <img class="logo" src="icon.svg" alt="machin logo">
-  <span class="badge">awesome-machin · 160 entries</span>
+  <span class="badge">awesome-machin · 161 entries</span>
   <h1>awesome-machin</h1>
   <p class="tag">Everything built with <b>machin</b> — MFL, the <i>Machine-First Language</i>:
   a terse, type-inferred, agent-friendly language compiled to native code through C.
@@ -80,9 +80,9 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
     <a href="https://play.intrane.fr">try it in the browser</a>
     <a href="https://github.com/javimosch/awesome-machin">this list</a>
   </div>
-  <div class="search"><input id="q" type="search" placeholder="filter 160 entries… (name or text)" autofocus></div>
+  <div class="search"><input id="q" type="search" placeholder="filter 161 entries… (name or text)" autofocus></div>
 </div></header>
-<nav><a href="#the-language">The language <span class="n">1</span></a><a href="#learning-reference">Learning &amp; reference <span class="n">1</span></a><a href="#cli-tools-services">CLI tools &amp; services <span class="n">92</span></a><a href="#game-dev">Game dev <span class="n">46</span></a><a href="#web">Web <span class="n">12</span></a><a href="#crypto-protocols">Crypto &amp; protocols <span class="n">6</span></a><a href="#in-the-machin-repo">In the machin repo <span class="n">2</span></a></nav>
+<nav><a href="#the-language">The language <span class="n">1</span></a><a href="#learning-reference">Learning &amp; reference <span class="n">1</span></a><a href="#cli-tools-services">CLI tools &amp; services <span class="n">93</span></a><a href="#game-dev">Game dev <span class="n">46</span></a><a href="#web">Web <span class="n">12</span></a><a href="#crypto-protocols">Crypto &amp; protocols <span class="n">6</span></a><a href="#in-the-machin-repo">In the machin repo <span class="n">2</span></a></nav>
 <main class="wrap">
 <section id="the-language"><h2>The language <span class="n">1</span></h2>
 <p class="secnote">Organized by domain: <strong>CLI tools &amp; services</strong>, <strong>Game dev</strong>, <strong>Web</strong>, <strong>Crypto &amp; protocols</strong>. New repos follow a domain-scoped naming convention — <code>machin-game-demo-<em></code> for games/graphics, <code>machin-web-demo-</em></code> for web.</p>
@@ -93,7 +93,7 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
 <ul class="dir">
 <li><a class="name" href="https://github.com/javimosch/machin-learn">machin-learn</a><span class="dash">—</span> <span class="desc">a <strong>knowledge base for agents</strong> learning MFL: seven skill files covering the language, builtins, gotchas/pitfalls, terminal/TUI, networking, storage/SQLite, and C FFI. Each skill is a self-contained <code>.md</code> an agent can load in one <code>read</code> call, with concrete examples and warnings for every caveat — designed to help budget models master machin fast.</span></li>
 </ul></section>
-<section id="cli-tools-services"><h2>CLI tools &amp; services <span class="n">92</span></h2>
+<section id="cli-tools-services"><h2>CLI tools &amp; services <span class="n">93</span></h2>
 <ul class="dir">
 <li><a class="name" href="https://github.com/javimosch/bilan">bilan</a><span class="dash">—</span> <span class="desc"><strong><a href="https://bilan.intrane.fr/llms.txt">▶ live</a></strong> · the <strong>deterministic financial ledger + tax radar for professionnels pluri-actifs</strong> (salary + micro-BNC/BIC + crypto + rent + dividends in one foyer): one MFL binary over one SQLite ledger, with <strong>no LLM inside by design</strong> — tax and money math must be deterministic and auditable, so bilan stores and computes while <em>the client's own agent</em> (claude-code/pi/opencode) parses the messy broker exports and explains the numbers. Streams, signed-cent transactions, <strong>idempotent CSV imports</strong> (etoro/revolut/generic — delimiter-sniffed, fr dates and <code>1 234,56</code> amounts, quoted commas), and the radar: regime math (abattements, social charges, PFU, the crypto €305 form-2086 exemption) computed from a <strong>rate card stored as data</strong> in <code>tax_rules</code> — a loi de finances change is <code>bilan rule set</code>, never a new binary. Hosted is <strong>pay-as-you-go only</strong> via <a href="https://peage.intrane.fr">peage</a>: 50 gift calls per tenant, then 1 cent per call charged to the caller's wallet (a 402 carries the pay object the agent hands to its human); local mode is and stays free. Full <a href="https://cli-specs.intrane.fr/">cli-specs</a> <code>output</code>/<code>guide</code>/<code>feedback</code>/<code>update</code>; 53 unit + 58 offline smoke checks.</span></li>
 <li><a class="name" href="https://github.com/javimosch/essaim">essaim</a><span class="dash">—</span> <span class="desc">an <strong>agent-first BitTorrent client</strong> in one 144 kB binary: bencode, the peer wire protocol (BEP 3), UDP <em>and</em> HTTP trackers (BEP 15 / BEP 3), magnet metadata exchange (BEP 9 over BEP 10) and SHA-1 piece verification, all <strong>pure MFL</strong> — no libtorrent, no Node. Blocks are pipelined 16 KiB at a time; nothing is believed until a piece's SHA-1 matches the torrent's commitment; and there is <strong>no progress journal</strong> — the files on disk <em>are</em> the state, so a rerun re-verifies and resumes. Search treats an index as a <strong>config row, not code</strong> (a URL template plus field paths). <code>machin build --race-safe</code> passes, so the whole engine is <em>proved</em> data-race free. Live-verified end to end: <code>search</code> → a 10.6 MB archive.org item → <code>get</code> → 21/21 pieces in 4.3 s → <code>unzip -t</code> clean, and the same content via magnet downloaded byte-identically to the <code>.torrent</code> path. <strong>Drove two additions into machin</strong> (v0.138.0): <code>udp_socket</code>/<code>udp_sendto</code>/<code>udp_recvfrom</code> and <code>write_file_at</code>. <a href="https://cli-specs.intrane.fr/">cli-specs</a> <code>output</code>/<code>guide</code>/<code>update</code>/<code>feedback</code>; ships <strong>no telemetry</strong> by design.</span></li>
@@ -130,6 +130,7 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
 <li><a class="name" href="https://github.com/javimosch/machin-grep">machin-grep</a><span class="dash">—</span> <span class="desc">a regex line matcher (pocket <code>grep</code>): match/invert/count/only/line-numbers over a POSIX ERE. Drove <strong>regex</strong> builtins (<code>regex_match</code>/<code>find</code>/<code>groups</code>/<code>replace</code>) into machin.</span></li>
 <li><a class="name" href="https://github.com/javimosch/machin-words">machin-words</a><span class="dash">—</span> <span class="desc">a fast <code>\w+</code> word counter for source trees: mmap + word-start counting + per-core workers; ~17–25× faster than <code>rg -o --count-matches</code> on 51 MB of source.</span></li>
 <li><a class="name" href="https://github.com/javimosch/machin-deflate">machin-deflate</a><span class="dash">—</span> <span class="desc">a clean-room deflate compressor: parallel LZ77 + dynamic Huffman; smaller output than libdeflate level 6 and ~2× faster than zlib on 52 MB of source.</span></li>
+<li><a class="name" href="https://github.com/javimosch/machin-fastfloat">machin-fastfloat</a><span class="dash">—</span> <span class="desc">a clean-room fast float parser: bit-exact vs fast_float/strtod, ~4–5× faster than fast_float with parallel mmap workers.</span></li>
 <li><a class="name" href="https://github.com/javimosch/machin-jwt">machin-jwt</a><span class="dash">—</span> <span class="desc">a JWT decoder: decode header/payload (base64url JSON) and extract a claim. Drove <strong>base64</strong> builtins (<code>base64_encode</code>/<code>base64_decode</code>) into machin.</span></li>
 <li><a class="name" href="https://github.com/javimosch/machin-hmac">machin-hmac</a><span class="dash">—</span> <span class="desc">compute/verify HMAC-SHA256 (or SHA-256) signatures — webhook verification (GitHub/Stripe). Drove <strong>hash</strong> builtins (<code>sha256</code>/<code>hmac_sha256</code>) into machin.</span></li>
 <li><a class="name" href="https://github.com/javimosch/machin-wc">machin-wc</a><span class="dash">—</span> <span class="desc">a <code>wc</code> clone (lines/words/bytes), matching coreutils. Drove <strong><code>read_stdin</code></strong> (slurp stdin verbatim) into machin.</span></li>
