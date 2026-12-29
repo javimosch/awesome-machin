@@ -1,5 +1,7 @@
 # Awesome machin [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**[▶ Browse the directory](https://javimosch.github.io/awesome-machin/)** · mirror: [machin-lang.intrane.fr](https://machin-lang.intrane.fr)
+
 A curated list of things built with **[machin](https://github.com/javimosch/machin)** — MFL, the Machine-First Language. machin compiles a terse, type-inferred, agent-friendly language to native code through C: small static binaries, no runtime.
 
 > New machin app? Open a PR adding a one-line entry. Keep the list machine-first: terse, linked, current.
